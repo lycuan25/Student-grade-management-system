@@ -50,7 +50,7 @@ student-grade-management-system/
 1. Clone the repository
 
 ```
-git clone https://github.com/yourusername/student-grade-management-system.git
+git clone https://github.com/lycuan25/student-grade-management-system.git
 ```
 
 2. Open the project in VS Code or Eclipse.
